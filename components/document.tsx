@@ -8,7 +8,7 @@ const font = Schibsted_Grotesk({ subsets: ["latin", "latin-ext"], variable: "--f
 export const viewport: Viewport = { themeColor: "#f7b200" };
 
 export const buildMetadata = (t: Content, path: string): Metadata => ({
-  metadataBase: new URL("https://caue-grassi.vercel.app"),
+  metadataBase: new URL("https://cauegrassi.com"),
   title: t.metaTitle,
   description: t.metaDescription,
   alternates: { canonical: path, languages: { en: "/", "pt-BR": "/pt", "x-default": "/" } },

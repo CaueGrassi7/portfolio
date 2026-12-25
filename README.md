@@ -1,6 +1,6 @@
 # Portfolio
 
-Live at [caue-grassi.vercel.app](https://caue-grassi.vercel.app).
+Live at [cauegrassi.com](https://cauegrassi.com).
 
 Personal site built with Next.js. English is served at `/` and Portuguese at `/pt`. All text, in both languages, is in `components/content.ts`; the page itself is `components/home.tsx`.
 
