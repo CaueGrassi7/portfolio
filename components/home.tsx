@@ -91,10 +91,11 @@ function Timeline({ from, to }: { from: string; to: string }) {
   return <div className="span" aria-hidden="true"><i style={{ left: `${left}%`, width: `${width}%` }} /></div>;
 }
 
-function Actions({ t }: { t: Content }) {
+function Actions({ t, resume }: { t: Content; resume?: boolean }) {
   return (
     <div className="actions">
       <a className="button" href={links.email}>{t.emailMe}</a>
+      {resume && <a href="#resume">{t.resume.link}</a>}
       <a href={links.linkedin}>LinkedIn</a>
       <a href={links.github}>GitHub</a>
     </div>
@@ -123,7 +124,7 @@ export function Home({ t }: { t: Content }) {
         <div className="wrap intro">
           <h1>{t.headline}</h1>
           <p className="lead">{t.intro}</p>
-          <Actions t={t} />
+          <Actions t={t} resume />
         </div>
         <RewarmingCurves />
         <dl className="wrap facts">
@@ -232,6 +233,29 @@ export function Home({ t }: { t: Content }) {
               <div key={term}><dt>{term}</dt><dd>{value}</dd></div>
             ))}
           </dl>
+        </section>
+
+        <section id="resume" className="mist">
+          <div className="wrap case resume">
+            <div className="copy">
+              <h2>{t.resume.title}</h2>
+              <p className="lead">{t.resume.text}</p>
+              <div className="actions">
+                <a className="button" href={t.resume.file} download>{t.resume.download}</a>
+                <a href={t.resume.file} target="_blank">{t.resume.open}</a>
+              </div>
+              <a href={t.resume.other.href} lang={t.resume.other.lang} hrefLang={t.resume.other.lang} target="_blank">
+                {t.resume.other.text}
+              </a>
+            </div>
+            <div className="pages">
+              {t.resume.pages.map((page, i) => (
+                <a key={page.src} href={`${t.resume.file}#page=${i + 1}`} target="_blank">
+                  <Image src={page.src} alt={page.alt} width={910} height={1287} sizes="(max-width: 900px) 50vw, 380px" />
+                </a>
+              ))}
+            </div>
+          </div>
         </section>
       </main>
 

@@ -147,6 +147,19 @@ const en = {
       text: "Livestock data services in Java and Spring Boot, with PostgreSQL query design and performance tuning.",
     },
   ],
+  resume: {
+    link: "Resume",
+    title: "Resume",
+    text: "Two pages with my experience, education and projects.",
+    download: "Download PDF",
+    open: "Open in the browser",
+    file: "/caue-grassi-resume.pdf",
+    pages: [
+      { src: "/resume-1.png", alt: "First page of the resume: summary, education, languages and current jobs" },
+      { src: "/resume-2.png", alt: "Second page of the resume: earlier jobs and projects" },
+    ],
+    other: { text: "Versão em português", href: "/caue-grassi-curriculo.pdf", lang: "pt-BR" },
+  },
   contact: {
     title: "Hiring for a remote team?",
     text: "Tell me what you’re building and where you need help.",
@@ -286,6 +299,19 @@ const pt: Content = {
       text: "Serviços de dados da pecuária em Java e Spring Boot, com modelagem de consultas e otimização de desempenho no PostgreSQL.",
     },
   ],
+  resume: {
+    link: "Currículo",
+    title: "Currículo",
+    text: "Duas páginas com minha experiência, formação e projetos.",
+    download: "Baixar PDF",
+    open: "Abrir no navegador",
+    file: "/caue-grassi-curriculo.pdf",
+    pages: [
+      { src: "/curriculo-1.png", alt: "Primeira página do currículo: resumo, formação, idiomas e empregos atuais" },
+      { src: "/curriculo-2.png", alt: "Segunda página do currículo: experiências anteriores e projetos" },
+    ],
+    other: { text: "English version", href: "/caue-grassi-resume.pdf", lang: "en" },
+  },
   contact: {
     title: "Tem uma vaga no seu time?",
     text: "Me conte o que vocês estão construindo e onde precisam de ajuda.",
