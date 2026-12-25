@@ -8,3 +8,5 @@ Personal site built with Next.js. English is served at `/` and Portuguese at `/p
 npm install
 npm run dev
 ```
+
+Pushes to `main` are deployed automatically by Vercel.
